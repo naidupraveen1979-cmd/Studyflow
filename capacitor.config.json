@@ -1,0 +1,6 @@
+{
+  "appId": "com.studyflow.app",
+  "appName": "StudyFlow",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
